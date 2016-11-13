@@ -6,6 +6,7 @@
 * http://www.adobe.com/devnet/rtmp.html
 * http://download.csdn.net/detail/leixiaohua1020/6563059 RTMP协议中文翻译
 * http://blog.csdn.net/xiaguamanshu/article/details/5457290
+* http://blog.chinaunix.net/uid-17102734-id-3986995.html (RTMP协议介绍)
 
 ### HLS
 * http://www.cnblogs.com/haibindev/archive/2013/01/30/2880764.html
