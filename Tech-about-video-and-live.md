@@ -1,5 +1,8 @@
 ## 直播技术
 ### RTMP
 
+
+* ActionScript实现简单的推流和拉流: http://blog.csdn.net/leixiaohua1020/article/details/43936141
+
 ### HLS
 * http://www.cnblogs.com/haibindev/archive/2013/01/30/2880764.html
