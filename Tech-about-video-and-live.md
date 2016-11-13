@@ -4,6 +4,7 @@
 * http://blog.csdn.net/defonds/article/details/17534903
 * ActionScript实现简单的推流和拉流: http://blog.csdn.net/leixiaohua1020/article/details/43936141
 * http://www.adobe.com/devnet/rtmp.html
+* http://download.csdn.net/detail/leixiaohua1020/6563059 RTMP协议中文翻译
 * http://blog.csdn.net/xiaguamanshu/article/details/5457290
 
 ### HLS
